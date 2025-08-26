@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "YR1Ka90G2VFe6mTEDm3F6+CakivuzpeGoumDx7bMqHw=",
+  "Source": "PaymentsAPi",
+  "BasePath": "_content/PaymentsAPi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
